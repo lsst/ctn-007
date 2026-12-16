@@ -91,16 +91,16 @@ these channels; the summary says in each case what is missing.
 \toprule
  & Status & Issues \\
 \midrule
-\textcolor{stres}{\textbf{R}} & Resolved & 14 \\
-\textcolor{stmit}{\textbf{M}} & Mitigated & 14 \\
+\textcolor{stres}{\textbf{R}} & Resolved & 19 \\
+\textcolor{stmit}{\textbf{M}} & Mitigated & 15 \\
 \textcolor{stwrk}{\textbf{W}} & Workaround & 9 \\
-\textcolor{stopn}{\textbf{O}} & Open & 25 \\
+\textcolor{stopn}{\textbf{O}} & Open & 30 \\
 \textcolor{sttra}{\textbf{T}} & Transferred & 2 \\
 \midrule
- & \textbf{Total} & \textbf{64} \\
+ & \textbf{Total} & \textbf{75} \\
 \bottomrule
 \end{tabular}
-\caption{Status of the 64 issues identified in the LSSTCam operations
+\caption{Status of the 75 issues identified in the LSSTCam operations
 channels between January 2025 and July 2026.  Open covers both ends of a spectrum: issues that were still
 generating traffic in July 2026, and issues that were never closed and simply
 stopped being mentioned --- the timeline of
@@ -112,8 +112,8 @@ entries most likely to need a decision and action.}
 \begin{figure}[htbp]
 \centering
 \begingroup\hypersetup{hidelinks}%
-\begin{tikzpicture}[x=0.660cm, y=-0.258cm]
-\foreach \m in {0,1,...,19} { \draw[issgrid,line width=0.4pt] (\m,-0.7) -- (\m,63.70); }
+\begin{tikzpicture}[x=0.660cm, y=-0.226cm]
+\foreach \m in {0,1,...,19} { \draw[issgrid,line width=0.4pt] (\m,-0.7) -- (\m,74.70); }
 \node[font=\tiny] at (0.500,-1.05) {J};
 \node[font=\tiny] at (1.500,-1.05) {F};
 \node[font=\tiny] at (2.500,-1.05) {M};
@@ -133,24 +133,24 @@ entries most likely to need a decision and action.}
 \node[font=\tiny] at (16.500,-1.05) {M};
 \node[font=\tiny] at (17.500,-1.05) {J};
 \node[font=\tiny] at (18.500,-1.05) {J};
-\draw[black!55,line width=0.7pt] (12,-0.7) -- (12,63.70);
+\draw[black!55,line width=0.7pt] (12,-0.7) -- (12,74.70);
 \node[font=\scriptsize\bfseries,text=black!60,anchor=west] at (0.15,-1.95) {2025};
 \node[font=\scriptsize\bfseries,text=black!60,anchor=west] at (12.15,-1.95) {2026};
-\fill[black!7] (9.000,-0.7) rectangle (9.613,63.70);
-\fill[black!7] (12.645,-0.7) rectangle (13.536,63.70);
-\fill[black!7] (16.065,-0.7) rectangle (16.226,63.70);
-\fill[black!7] (17.700,-0.7) rectangle (17.800,63.70);
-\draw[black!40,dashed,line width=0.4pt] (1.143,-0.7) -- (1.143,63.70);
+\fill[black!7] (9.000,-0.7) rectangle (9.613,74.70);
+\fill[black!7] (12.645,-0.7) rectangle (13.536,74.70);
+\fill[black!7] (16.065,-0.7) rectangle (16.226,74.70);
+\fill[black!7] (17.700,-0.7) rectangle (17.800,74.70);
+\draw[black!40,dashed,line width=0.4pt] (1.143,-0.7) -- (1.143,74.70);
 \node[font=\tiny,text=black!55,anchor=west,rotate=38] at (1.143,-1.15) {on TEA};
-\draw[black!40,dashed,line width=0.4pt] (2.161,-0.7) -- (2.161,63.70);
+\draw[black!40,dashed,line width=0.4pt] (2.161,-0.7) -- (2.161,74.70);
 \node[font=\tiny,text=black!55,anchor=west,rotate=38] at (2.161,-2.05) {on TMA};
-\draw[black!40,dashed,line width=0.4pt] (5.733,-0.7) -- (5.733,63.70);
+\draw[black!40,dashed,line width=0.4pt] (5.733,-0.7) -- (5.733,74.70);
 \node[font=\tiny,text=black!55,anchor=west,rotate=38] at (5.733,-1.15) {First Look};
-\draw[black!40,dashed,line width=0.4pt] (9.613,-0.7) -- (9.613,63.70);
+\draw[black!40,dashed,line width=0.4pt] (9.613,-0.7) -- (9.613,74.70);
 \node[font=\tiny,text=black!55,anchor=west,rotate=38] at (9.613,-1.15) {back on sky};
-\draw[black!40,dashed,line width=0.4pt] (13.536,-0.7) -- (13.536,63.70);
+\draw[black!40,dashed,line width=0.4pt] (13.536,-0.7) -- (13.536,74.70);
 \node[font=\tiny,text=black!55,anchor=west,rotate=38] at (13.536,-2.05) {vacuum repair};
-\draw[black!40,dashed,line width=0.4pt] (18.387,-0.7) -- (18.387,63.70);
+\draw[black!40,dashed,line width=0.4pt] (18.387,-0.7) -- (18.387,74.70);
 \node[font=\tiny,text=black!55,anchor=east,rotate=38] at (18.387,-1.15) {storm};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,0.00) {\hyperref[iss:CRYO-01]{CRYO-01}};
 \draw[issspan,line width=1.0pt] (4.226,0.00) -- (18.161,0.00);
@@ -553,154 +553,238 @@ entries most likely to need a decision and action.}
 \node[font=\tiny\bfseries,text=white,fill=stmit,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,43.00) {M};
 \draw[issgrid,line width=0.6pt] (-4.33,43.50) -- (19.90,43.50);
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,44.00) {\hyperref[iss:FES-01]{FES-01}};
-\draw[issspan,line width=1.0pt] (4.032,44.00) -- (17.467,44.00);
-\fill[stres] (4.032,43.91) rectangle (4.935,44.09);
-\fill[stres] (5.620,43.91) rectangle (5.780,44.09);
-\fill[stres] (6.161,43.91) rectangle (6.387,44.09);
-\fill[stres] (6.710,43.91) rectangle (6.903,44.09);
-\fill[stres] (7.097,43.91) rectangle (7.257,44.09);
-\fill[stres] (9.000,43.91) rectangle (9.613,44.09);
-\fill[stres] (10.367,43.91) rectangle (10.667,44.09);
-\fill[stres] (11.226,43.91) rectangle (11.387,44.09);
-\fill[stres] (12.388,43.91) rectangle (12.548,44.09);
-\fill[stres] (16.565,43.91) rectangle (16.725,44.09);
-\fill[stres] (17.387,43.91) rectangle (17.547,44.09);
+\draw[issspan,line width=1.0pt] (1.464,44.00) -- (2.742,44.00);
+\fill[stres] (1.384,43.91) rectangle (1.544,44.09);
+\fill[stres] (2.548,43.91) rectangle (2.742,44.09);
 \node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,44.00) {R};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,45.00) {\hyperref[iss:FES-02]{FES-02}};
-\draw[issspan,line width=1.0pt] (3.400,45.00) -- (3.800,45.00);
-\fill[stres] (3.400,44.91) rectangle (3.800,45.09);
+\draw[issspan,line width=1.0pt] (8.433,45.00) -- (11.516,45.00);
+\fill[stres] (8.353,44.91) rectangle (8.513,45.09);
+\fill[stres] (10.287,44.91) rectangle (10.447,45.09);
+\fill[stres] (10.533,44.91) rectangle (10.767,45.09);
+\fill[stres] (11.436,44.91) rectangle (11.596,45.09);
 \node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,45.00) {R};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,46.00) {\hyperref[iss:FES-03]{FES-03}};
-\draw[issspan,line width=1.0pt] (1.429,46.00) -- (18.258,46.00);
-\fill[stmit] (1.366,45.91) rectangle (1.526,46.09);
-\fill[stmit] (2.742,45.91) rectangle (2.903,46.09);
-\fill[stmit] (3.603,45.91) rectangle (3.763,46.09);
-\fill[stmit] (8.003,45.91) rectangle (8.163,46.09);
-\fill[stmit] (9.662,45.91) rectangle (9.822,46.09);
-\fill[stmit] (10.985,45.91) rectangle (11.145,46.09);
-\fill[stmit] (11.307,45.91) rectangle (11.467,46.09);
-\fill[stmit] (13.000,45.91) rectangle (14.968,46.09);
-\fill[stmit] (16.759,45.91) rectangle (16.919,46.09);
-\fill[stmit] (17.067,45.91) rectangle (17.367,46.09);
-\fill[stmit] (18.178,45.91) rectangle (18.338,46.09);
-\node[font=\tiny\bfseries,text=white,fill=stmit,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,46.00) {M};
+\draw[issspan,line width=1.0pt] (11.387,46.00) -- (18.387,46.00);
+\fill[issspan] (18.387,45.91) -- (18.387,46.09) -- (18.599,46.00) -- cycle;
+\fill[stopn] (11.307,45.91) rectangle (11.467,46.09);
+\fill[stopn] (14.323,45.91) rectangle (14.548,46.09);
+\fill[stopn] (15.153,45.91) rectangle (15.313,46.09);
+\fill[stopn] (15.353,45.91) rectangle (15.513,46.09);
+\fill[stopn] (16.694,45.91) rectangle (16.854,46.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,46.00) {O};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,47.00) {\hyperref[iss:FES-04]{FES-04}};
-\draw[issspan,line width=1.0pt] (8.433,47.00) -- (18.387,47.00);
-\fill[issspan] (18.387,46.91) -- (18.387,47.09) -- (18.599,47.00) -- cycle;
-\fill[stopn] (8.353,46.91) rectangle (8.513,47.09);
-\fill[stopn] (10.367,46.91) rectangle (10.767,47.09);
-\fill[stopn] (11.307,46.91) rectangle (11.467,47.09);
-\fill[stopn] (12.114,46.91) rectangle (12.274,47.09);
-\fill[stopn] (14.323,46.91) rectangle (14.581,47.09);
-\fill[stopn] (15.233,46.91) rectangle (15.433,47.09);
-\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,47.00) {O};
+\draw[issspan,line width=1.0pt] (3.733,47.00) -- (15.433,47.00);
+\fill[stres] (3.653,46.91) rectangle (3.813,47.09);
+\fill[stres] (5.187,46.91) rectangle (5.347,47.09);
+\fill[stres] (6.275,46.91) rectangle (6.435,47.09);
+\fill[stres] (6.630,46.91) rectangle (6.790,47.09);
+\fill[stres] (10.433,46.91) rectangle (10.767,47.09);
+\fill[stres] (15.353,46.91) rectangle (15.513,47.09);
+\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,47.00) {R};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,48.00) {\hyperref[iss:FES-05]{FES-05}};
-\draw[issspan,line width=1.0pt] (17.600,48.00) -- (18.387,48.00);
-\fill[issspan] (18.387,47.91) -- (18.387,48.09) -- (18.599,48.00) -- cycle;
-\fill[stopn] (17.600,47.91) rectangle (18.258,48.09);
-\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,48.00) {O};
+\draw[issspan,line width=1.0pt] (3.900,48.00) -- (17.467,48.00);
+\fill[stres] (3.900,47.91) rectangle (4.903,48.09);
+\fill[stres] (5.100,47.91) rectangle (6.548,48.09);
+\fill[stres] (9.000,47.91) rectangle (9.645,48.09);
+\fill[stres] (10.053,47.91) rectangle (10.213,48.09);
+\fill[stres] (12.404,47.91) rectangle (12.564,48.09);
+\fill[stres] (17.387,47.91) rectangle (17.547,48.09);
+\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,48.00) {R};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,49.00) {\hyperref[iss:FES-06]{FES-06}};
-\draw[issspan,line width=1.0pt] (6.742,49.00) -- (6.935,49.00);
-\fill[stres] (6.742,48.91) rectangle (6.935,49.09);
-\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,49.00) {R};
+\draw[issspan,line width=1.0pt] (11.194,49.00) -- (18.387,49.00);
+\fill[issspan] (18.387,48.91) -- (18.387,49.09) -- (18.599,49.00) -- cycle;
+\fill[stopn] (11.146,48.91) rectangle (11.306,49.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,49.00) {O};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,50.00) {\hyperref[iss:FES-07]{FES-07}};
-\draw[issspan,line width=1.0pt] (3.900,50.00) -- (5.333,50.00);
-\fill[stres] (3.820,49.91) rectangle (3.980,50.09);
-\fill[stres] (5.220,49.91) rectangle (5.380,50.09);
+\draw[issspan,line width=1.0pt] (3.400,50.00) -- (12.484,50.00);
+\fill[stres] (3.400,49.91) rectangle (3.800,50.09);
+\fill[stres] (3.920,49.91) rectangle (4.080,50.09);
+\fill[stres] (9.032,49.91) rectangle (9.258,50.09);
+\fill[stres] (12.404,49.91) rectangle (12.564,50.09);
 \node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,50.00) {R};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,51.00) {\hyperref[iss:FES-08]{FES-08}};
-\draw[issspan,line width=1.0pt] (4.452,51.00) -- (18.387,51.00);
-\fill[issspan] (18.387,50.91) -- (18.387,51.09) -- (18.599,51.00) -- cycle;
-\fill[stopn] (4.452,50.91) rectangle (4.613,51.09);
-\fill[stopn] (5.387,50.91) rectangle (5.547,51.09);
-\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,51.00) {O\,?};
+\draw[issspan,line width=1.0pt] (3.200,51.00) -- (9.258,51.00);
+\fill[stres] (3.120,50.91) rectangle (3.280,51.09);
+\fill[stres] (3.567,50.91) rectangle (3.933,51.09);
+\fill[stres] (6.935,50.91) rectangle (7.323,51.09);
+\fill[stres] (9.178,50.91) rectangle (9.338,51.09);
+\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,51.00) {R};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,52.00) {\hyperref[iss:FES-09]{FES-09}};
-\draw[issspan,line width=1.0pt] (16.355,52.00) -- (18.387,52.00);
-\fill[issspan] (18.387,51.91) -- (18.387,52.09) -- (18.599,52.00) -- cycle;
-\fill[stopn] (16.355,51.91) rectangle (16.774,52.09);
-\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,52.00) {O};
+\draw[issspan,line width=1.0pt] (6.742,52.00) -- (9.452,52.00);
+\fill[stres] (6.742,51.91) rectangle (6.903,52.09);
+\fill[stres] (7.114,51.91) rectangle (7.274,52.09);
+\fill[stres] (7.275,51.91) rectangle (7.435,52.09);
+\fill[stres] (9.000,51.91) rectangle (9.452,52.09);
+\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,52.00) {R};
 \node[font=\tiny\ttfamily,anchor=east] at (-0.121,53.00) {\hyperref[iss:FES-10]{FES-10}};
-\draw[issspan,line width=1.0pt] (15.867,53.00) -- (18.387,53.00);
-\fill[issspan] (18.387,52.91) -- (18.387,53.09) -- (18.599,53.00) -- cycle;
-\fill[stopn] (15.867,52.91) rectangle (16.194,53.09);
-\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,53.00) {O};
-\draw[issgrid,line width=0.6pt] (-4.33,53.50) -- (19.90,53.50);
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,54.00) {\hyperref[iss:OPT-01]{OPT-01}};
-\draw[issspan,line width=1.0pt] (3.533,54.00) -- (9.677,54.00);
-\fill[stwrk] (3.533,53.91) rectangle (3.933,54.09);
-\fill[stwrk] (4.161,53.91) rectangle (4.355,54.09);
-\fill[stwrk] (5.187,53.91) rectangle (5.347,54.09);
-\fill[stwrk] (5.653,53.91) rectangle (5.813,54.09);
-\fill[stwrk] (8.087,53.91) rectangle (8.247,54.09);
-\fill[stwrk] (8.603,53.91) rectangle (8.763,54.09);
-\fill[stwrk] (9.597,53.91) rectangle (9.757,54.09);
-\node[font=\tiny\bfseries,text=white,fill=stwrk,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,54.00) {W};
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,55.00) {\hyperref[iss:OPT-02]{OPT-02}};
-\draw[issspan,line width=1.0pt] (3.600,55.00) -- (3.633,55.00);
-\fill[sttra] (3.537,54.91) rectangle (3.697,55.09);
-\node[font=\tiny\bfseries,text=white,fill=sttra,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,55.00) {T};
-\draw[issgrid,line width=0.6pt] (-4.33,55.50) -- (19.90,55.50);
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,56.00) {\hyperref[iss:MEC-01]{MEC-01}};
-\draw[issspan,line width=1.0pt] (0.871,56.00) -- (1.107,56.00);
-\fill[stres] (0.871,55.91) rectangle (1.107,56.09);
-\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,56.00) {R};
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,57.00) {\hyperref[iss:MEC-02]{MEC-02}};
-\draw[issspan,line width=1.0pt] (1.607,57.00) -- (18.387,57.00);
+\draw[issspan,line width=1.0pt] (0.871,53.00) -- (18.258,53.00);
+\fill[stmit] (0.871,52.91) rectangle (1.571,53.09);
+\fill[stmit] (2.775,52.91) rectangle (2.935,53.09);
+\fill[stmit] (8.053,52.91) rectangle (8.213,53.09);
+\fill[stmit] (9.855,52.91) rectangle (10.015,53.09);
+\fill[stmit] (10.820,52.91) rectangle (10.980,53.09);
+\fill[stmit] (15.087,52.91) rectangle (15.247,53.09);
+\fill[stmit] (17.067,52.91) rectangle (17.367,53.09);
+\fill[stmit] (18.178,52.91) rectangle (18.338,53.09);
+\node[font=\tiny\bfseries,text=white,fill=stmit,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,53.00) {M};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,54.00) {\hyperref[iss:FES-11]{FES-11}};
+\draw[issspan,line width=1.0pt] (2.581,54.00) -- (14.613,54.00);
+\fill[stmit] (2.501,53.91) rectangle (2.661,54.09);
+\fill[stmit] (3.533,53.91) rectangle (3.700,54.09);
+\fill[stmit] (3.887,53.91) rectangle (4.047,54.09);
+\fill[stmit] (4.630,53.91) rectangle (4.790,54.09);
+\fill[stmit] (9.662,53.91) rectangle (9.822,54.09);
+\fill[stmit] (14.533,53.91) rectangle (14.693,54.09);
+\node[font=\tiny\bfseries,text=white,fill=stmit,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,54.00) {M};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,55.00) {\hyperref[iss:FES-12]{FES-12}};
+\draw[issspan,line width=1.0pt] (3.567,55.00) -- (9.452,55.00);
+\fill[stres] (3.567,54.91) rectangle (3.933,55.09);
+\fill[stres] (5.237,54.91) rectangle (5.397,55.09);
+\fill[stres] (9.372,54.91) rectangle (9.532,55.09);
+\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,55.00) {R};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,56.00) {\hyperref[iss:FES-13]{FES-13}};
+\draw[issspan,line width=1.0pt] (6.742,56.00) -- (18.387,56.00);
+\fill[issspan] (18.387,55.91) -- (18.387,56.09) -- (18.599,56.00) -- cycle;
+\fill[stopn] (6.662,55.91) rectangle (6.822,56.09);
+\fill[stopn] (9.855,55.91) rectangle (10.015,56.09);
+\fill[stopn] (14.032,55.91) rectangle (14.613,56.09);
+\fill[stopn] (14.839,55.91) rectangle (14.999,56.09);
+\fill[stopn] (17.287,55.91) rectangle (17.447,56.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,56.00) {O};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,57.00) {\hyperref[iss:FES-14]{FES-14}};
+\draw[issspan,line width=1.0pt] (8.967,57.00) -- (18.387,57.00);
 \fill[issspan] (18.387,56.91) -- (18.387,57.09) -- (18.599,57.00) -- cycle;
-\fill[stopn] (1.527,56.91) rectangle (1.687,57.09);
-\fill[stopn] (7.759,56.91) rectangle (7.919,57.09);
-\fill[stopn] (9.065,56.91) rectangle (9.258,57.09);
+\fill[stopn] (8.967,56.91) rectangle (9.452,57.09);
+\fill[stopn] (10.087,56.91) rectangle (10.247,57.09);
+\fill[stopn] (16.759,56.91) rectangle (16.919,57.09);
+\fill[stopn] (17.287,56.91) rectangle (17.447,57.09);
 \node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,57.00) {O};
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,58.00) {\hyperref[iss:MEC-03]{MEC-03}};
-\draw[issspan,line width=1.0pt] (7.097,58.00) -- (18.387,58.00);
-\fill[issspan] (18.387,57.91) -- (18.387,58.09) -- (18.599,58.00) -- cycle;
-\fill[stopn] (7.097,57.91) rectangle (7.355,58.09);
-\fill[stopn] (8.120,57.91) rectangle (8.280,58.09);
-\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,58.00) {O};
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,59.00) {\hyperref[iss:MEC-04]{MEC-04}};
-\draw[issspan,line width=1.0pt] (0.645,59.00) -- (0.677,59.00);
-\fill[stwrk] (0.581,58.91) rectangle (0.741,59.09);
-\node[font=\tiny\bfseries,text=white,fill=stwrk,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,59.00) {W};
-\draw[issgrid,line width=0.6pt] (-4.33,59.50) -- (19.90,59.50);
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,60.00) {\hyperref[iss:IT-01]{IT-01}};
-\draw[issspan,line width=1.0pt] (1.179,60.00) -- (18.387,60.00);
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,58.00) {\hyperref[iss:FES-15]{FES-15}};
+\draw[issspan,line width=1.0pt] (3.467,58.00) -- (10.333,58.00);
+\fill[stres] (3.403,57.91) rectangle (3.563,58.09);
+\fill[stres] (4.452,57.91) rectangle (5.867,58.09);
+\fill[stres] (10.253,57.91) rectangle (10.413,58.09);
+\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,58.00) {R};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,59.00) {\hyperref[iss:FES-16]{FES-16}};
+\draw[issspan,line width=1.0pt] (16.355,59.00) -- (18.387,59.00);
+\fill[issspan] (18.387,58.91) -- (18.387,59.09) -- (18.599,59.00) -- cycle;
+\fill[stopn] (16.291,58.91) rectangle (16.451,59.09);
+\fill[stopn] (16.694,58.91) rectangle (16.854,59.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,59.00) {O};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,60.00) {\hyperref[iss:FES-17]{FES-17}};
+\draw[issspan,line width=1.0pt] (17.600,60.00) -- (18.387,60.00);
 \fill[issspan] (18.387,59.91) -- (18.387,60.09) -- (18.599,60.00) -- cycle;
-\fill[stmit] (1.179,59.91) rectangle (1.429,60.09);
-\fill[stmit] (3.153,59.91) rectangle (3.313,60.09);
-\fill[stmit] (4.081,59.91) rectangle (4.241,60.09);
-\fill[stmit] (5.020,59.91) rectangle (5.180,60.09);
-\fill[stmit] (6.372,59.91) rectangle (6.532,60.09);
-\fill[stmit] (7.743,59.91) rectangle (7.903,60.09);
-\fill[stmit] (8.870,59.91) rectangle (9.030,60.09);
-\fill[stmit] (9.162,59.91) rectangle (9.322,60.09);
-\fill[stmit] (10.470,59.91) rectangle (10.630,60.09);
-\fill[stmit] (11.404,59.91) rectangle (11.564,60.09);
-\fill[stmit] (12.823,59.91) rectangle (12.983,60.09);
-\fill[stmit] (14.097,59.91) rectangle (14.452,60.09);
-\fill[stmit] (15.233,59.91) rectangle (15.900,60.09);
-\fill[stmit] (16.129,59.91) rectangle (16.581,60.09);
-\fill[stmit] (17.920,59.91) rectangle (18.080,60.09);
-\node[font=\tiny\bfseries,text=white,fill=stmit,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,60.00) {M};
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,61.00) {\hyperref[iss:IT-02]{IT-02}};
-\draw[issspan,line width=1.0pt] (14.097,61.00) -- (14.839,61.00);
-\fill[stwrk] (14.097,60.91) rectangle (14.839,61.09);
-\node[font=\tiny\bfseries,text=white,fill=stwrk,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,61.00) {W};
-\draw[issgrid,line width=0.6pt] (-4.33,61.50) -- (19.90,61.50);
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,62.00) {\hyperref[iss:VAC-01]{VAC-01}};
-\draw[issspan,line width=1.0pt] (12.839,62.00) -- (13.536,62.00);
-\fill[sttra] (12.839,61.91) rectangle (13.536,62.09);
-\node[font=\tiny\bfseries,text=white,fill=sttra,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,62.00) {T};
-\node[font=\tiny\ttfamily,anchor=east] at (-0.121,63.00) {\hyperref[iss:VAC-02]{VAC-02}};
-\draw[issspan,line width=1.0pt] (16.129,63.00) -- (17.800,63.00);
-\fill[stwrk] (16.049,62.91) rectangle (16.209,63.09);
-\fill[stwrk] (17.253,62.91) rectangle (17.413,63.09);
-\fill[stwrk] (17.500,62.91) rectangle (17.800,63.09);
-\node[font=\tiny\bfseries,text=white,fill=stwrk,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,63.00) {W};
+\fill[stopn] (17.600,59.91) rectangle (18.258,60.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,60.00) {O};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,61.00) {\hyperref[iss:FES-18]{FES-18}};
+\draw[issspan,line width=1.0pt] (3.667,61.00) -- (6.323,61.00);
+\fill[stres] (3.667,60.91) rectangle (4.581,61.09);
+\fill[stres] (4.888,60.91) rectangle (5.048,61.09);
+\fill[stres] (5.387,60.91) rectangle (5.547,61.09);
+\fill[stres] (6.178,60.91) rectangle (6.338,61.09);
+\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,61.00) {R};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,62.00) {\hyperref[iss:FES-19]{FES-19}};
+\draw[issspan,line width=1.0pt] (15.867,62.00) -- (18.387,62.00);
+\fill[issspan] (18.387,61.91) -- (18.387,62.09) -- (18.599,62.00) -- cycle;
+\fill[stopn] (15.803,61.91) rectangle (15.963,62.09);
+\fill[stopn] (16.114,61.91) rectangle (16.274,62.09);
+\fill[stopn] (16.694,61.91) rectangle (16.854,62.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,62.00) {O};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,63.00) {\hyperref[iss:FES-20]{FES-20}};
+\draw[issspan,line width=1.0pt] (2.581,63.00) -- (18.387,63.00);
+\fill[issspan] (18.387,62.91) -- (18.387,63.09) -- (18.599,63.00) -- cycle;
+\fill[stopn] (2.581,62.91) rectangle (2.742,63.09);
+\fill[stopn] (6.468,62.91) rectangle (6.628,63.09);
+\fill[stopn] (8.120,62.91) rectangle (8.280,63.09);
+\fill[stopn] (10.020,62.91) rectangle (10.180,63.09);
+\fill[stopn] (10.487,62.91) rectangle (10.647,63.09);
+\fill[stopn] (14.275,62.91) rectangle (14.435,63.09);
+\fill[stopn] (17.187,62.91) rectangle (17.347,63.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,63.00) {O};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,64.00) {\hyperref[iss:FES-21]{FES-21}};
+\draw[issspan,line width=1.0pt] (4.161,64.00) -- (18.387,64.00);
+\fill[issspan] (18.387,63.91) -- (18.387,64.09) -- (18.599,64.00) -- cycle;
+\fill[stopn] (4.081,63.91) rectangle (4.241,64.09);
+\fill[stopn] (16.806,63.91) rectangle (17.267,64.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,64.00) {O};
+\draw[issgrid,line width=0.6pt] (-4.33,64.50) -- (19.90,64.50);
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,65.00) {\hyperref[iss:OPT-01]{OPT-01}};
+\draw[issspan,line width=1.0pt] (3.533,65.00) -- (9.677,65.00);
+\fill[stwrk] (3.533,64.91) rectangle (3.933,65.09);
+\fill[stwrk] (4.161,64.91) rectangle (4.355,65.09);
+\fill[stwrk] (5.187,64.91) rectangle (5.347,65.09);
+\fill[stwrk] (5.653,64.91) rectangle (5.813,65.09);
+\fill[stwrk] (8.087,64.91) rectangle (8.247,65.09);
+\fill[stwrk] (8.603,64.91) rectangle (8.763,65.09);
+\fill[stwrk] (9.597,64.91) rectangle (9.757,65.09);
+\node[font=\tiny\bfseries,text=white,fill=stwrk,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,65.00) {W};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,66.00) {\hyperref[iss:OPT-02]{OPT-02}};
+\draw[issspan,line width=1.0pt] (3.600,66.00) -- (3.633,66.00);
+\fill[sttra] (3.537,65.91) rectangle (3.697,66.09);
+\node[font=\tiny\bfseries,text=white,fill=sttra,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,66.00) {T};
+\draw[issgrid,line width=0.6pt] (-4.33,66.50) -- (19.90,66.50);
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,67.00) {\hyperref[iss:MEC-01]{MEC-01}};
+\draw[issspan,line width=1.0pt] (0.871,67.00) -- (1.107,67.00);
+\fill[stres] (0.871,66.91) rectangle (1.107,67.09);
+\node[font=\tiny\bfseries,text=white,fill=stres,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,67.00) {R};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,68.00) {\hyperref[iss:MEC-02]{MEC-02}};
+\draw[issspan,line width=1.0pt] (1.607,68.00) -- (18.387,68.00);
+\fill[issspan] (18.387,67.91) -- (18.387,68.09) -- (18.599,68.00) -- cycle;
+\fill[stopn] (1.527,67.91) rectangle (1.687,68.09);
+\fill[stopn] (7.759,67.91) rectangle (7.919,68.09);
+\fill[stopn] (9.065,67.91) rectangle (9.258,68.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,68.00) {O};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,69.00) {\hyperref[iss:MEC-03]{MEC-03}};
+\draw[issspan,line width=1.0pt] (7.097,69.00) -- (18.387,69.00);
+\fill[issspan] (18.387,68.91) -- (18.387,69.09) -- (18.599,69.00) -- cycle;
+\fill[stopn] (7.097,68.91) rectangle (7.355,69.09);
+\fill[stopn] (8.120,68.91) rectangle (8.280,69.09);
+\node[font=\tiny\bfseries,text=white,fill=stopn,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,69.00) {O};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,70.00) {\hyperref[iss:MEC-04]{MEC-04}};
+\draw[issspan,line width=1.0pt] (0.645,70.00) -- (0.677,70.00);
+\fill[stwrk] (0.581,69.91) rectangle (0.741,70.09);
+\node[font=\tiny\bfseries,text=white,fill=stwrk,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,70.00) {W};
+\draw[issgrid,line width=0.6pt] (-4.33,70.50) -- (19.90,70.50);
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,71.00) {\hyperref[iss:IT-01]{IT-01}};
+\draw[issspan,line width=1.0pt] (1.179,71.00) -- (18.387,71.00);
+\fill[issspan] (18.387,70.91) -- (18.387,71.09) -- (18.599,71.00) -- cycle;
+\fill[stmit] (1.179,70.91) rectangle (1.429,71.09);
+\fill[stmit] (3.153,70.91) rectangle (3.313,71.09);
+\fill[stmit] (4.081,70.91) rectangle (4.241,71.09);
+\fill[stmit] (5.020,70.91) rectangle (5.180,71.09);
+\fill[stmit] (6.372,70.91) rectangle (6.532,71.09);
+\fill[stmit] (7.743,70.91) rectangle (7.903,71.09);
+\fill[stmit] (8.870,70.91) rectangle (9.030,71.09);
+\fill[stmit] (9.162,70.91) rectangle (9.322,71.09);
+\fill[stmit] (10.470,70.91) rectangle (10.630,71.09);
+\fill[stmit] (11.404,70.91) rectangle (11.564,71.09);
+\fill[stmit] (12.823,70.91) rectangle (12.983,71.09);
+\fill[stmit] (14.097,70.91) rectangle (14.452,71.09);
+\fill[stmit] (15.233,70.91) rectangle (15.900,71.09);
+\fill[stmit] (16.129,70.91) rectangle (16.581,71.09);
+\fill[stmit] (17.920,70.91) rectangle (18.080,71.09);
+\node[font=\tiny\bfseries,text=white,fill=stmit,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,71.00) {M};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,72.00) {\hyperref[iss:IT-02]{IT-02}};
+\draw[issspan,line width=1.0pt] (14.097,72.00) -- (14.839,72.00);
+\fill[stwrk] (14.097,71.91) rectangle (14.839,72.09);
+\node[font=\tiny\bfseries,text=white,fill=stwrk,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,72.00) {W};
+\draw[issgrid,line width=0.6pt] (-4.33,72.50) -- (19.90,72.50);
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,73.00) {\hyperref[iss:VAC-01]{VAC-01}};
+\draw[issspan,line width=1.0pt] (12.839,73.00) -- (13.536,73.00);
+\fill[sttra] (12.839,72.91) rectangle (13.536,73.09);
+\node[font=\tiny\bfseries,text=white,fill=sttra,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,73.00) {T};
+\node[font=\tiny\ttfamily,anchor=east] at (-0.121,74.00) {\hyperref[iss:VAC-02]{VAC-02}};
+\draw[issspan,line width=1.0pt] (16.129,74.00) -- (17.800,74.00);
+\fill[stwrk] (16.049,73.91) rectangle (16.209,74.09);
+\fill[stwrk] (17.253,73.91) rectangle (17.413,74.09);
+\fill[stwrk] (17.500,73.91) rectangle (17.800,74.09);
+\node[font=\tiny\bfseries,text=white,fill=stwrk,rounded corners=1pt,inner sep=1.0pt,minimum width=0.26cm,anchor=west] at (18.690,74.00) {W};
 \end{tikzpicture}%
 \endgroup
 \caption{Activity timeline of the issues in the register, January 2025 to the closure of
 the summit on 13~July 2026.  A solid bar marks a period in which the issue was being worked on
-in \#cam-summit-ops, \#cam-operator or \#cam-filter-exchange; the thin grey line joins first to
+in \#cam-summit-ops, \#cam-operator or \#cam-filter-exchange (and \#fcs-integration for the FES); the thin grey line joins first to
 last mention, so gaps in it show how long an issue lay untouched.  Bars reaching the right-hand
 edge were still open when the record ends.  The letter at the right is the status of
 Table~\ref{tab:issue-status}; ``?'' marks an outcome not determinable from the channels.  Grey
@@ -1398,53 +1482,97 @@ java.lang.NullPointerException: Cannot invoke "java.lang.Boolean.booleanValue()"
 
 \noindent\textit{Filter exchange system}
 \begin{description}
-\item[FES-01]\label{iss:FES-01} \textbf{Carousel clamp faults.}
-  \emph{First to last mention 2025-05-02 to 2026-06-15; status \textcolor{stres}{\textbf{Resolved}}.}
-  The dominant filter-exchange failure mode: a carousel clamp fails to open or lock within the allowed time, faulting the changer and costing observing time.  It was attacked from three sides --- automated unclamping recovery in July (error rate below 1 in 400 over 1000 exchanges once deployed), servicing and greasing of the socket clamps during the October shutdown, and a warm-up brake sequence in November --- and the rate came down, but socket-specific faults were still occurring in December.  A filter had to be removed from the camera in July when socket~3 could not be trusted.  Closed by the October 2025 maintenance, which is where the cause was found.  All ten clamps were dismounted and greased --- they had not been touched since the 2021 installation --- and the socket~3 clamp was found with bare steel on steel where a coating patch was missing.  Before that the rate had reached roughly one fault a day at the start of July 2025, held off only by an automated unclamping recovery deployed on July~9--11.  After the maintenance: ``No friction in clamps, all sockets in nominal operating condition'' (2025-10-10).  A thousand filter changes in the 2 months that followed produced two stopping errors, against a target of fewer than one intervention in a thousand, and the three thousandth change was reached in February 2026.  Socket~1 went on asking for an occasional recovery; a software mitigation for it --- a short pulse of unlock current after release --- was tested successfully on 2026 June~15.
+\item[FES-01]\label{iss:FES-01} \textbf{Carousel encoder cable in bay F.}
+  \emph{First to last mention 2025-02-14 to 2025-03-24; status \textcolor{stres}{\textbf{Resolved}}.}
+  In February 2025 the carousel could not rotate normally.  The encoder ribbon cable in bay~F was not fully plugged in.  A loose non-captive screw with metal shavings on it was also found in that bay.  The plug was reseated on March~18 and held by a new adjustable 3D-printed part, and carousel rotation came back on March~19.  A similar part was fitted in bay~D a few days later.  The carousel was without normal rotation for about five weeks, before science operations.
 
-\item[FES-02]\label{iss:FES-02} \textbf{Carousel socket 3 slip-ring collector.}
-  \emph{First to last mention 2025-04-13 to 2025-04-25; status \textcolor{stres}{\textbf{Resolved}}.}
-  Socket~3 lost communication intermittently during carousel rotation, depending on rotation speed and direction and often recovering at one particular place on the slip ring.  The cause was a spring-loaded carbon collector contact that was not sliding freely; it was replaced on April~24--25 and the socket recovered (\rubintkt{SUMMIT-10680}).  The eight untouched collectors, and the effect of the very dry camera atmosphere on them, were noted as a residual risk.
+\item[FES-02]\label{iss:FES-02} \textbf{Sticky carousel at the start of a rotation.}
+  \emph{First to last mention 2025-09-14 to 2025-12-17; status \textcolor{stres}{\textbf{Resolved}}.}
+  On the first move after a long idle period, the brakes opened and the motor current rose above 1\,A, but the carousel barely moved (about 20\,$\mu$m).  The controller reported a following error, together with errors 0xff12, 0x2310 and 0x8611.  It happened on 2025 September~14 (\rubintkt{LSSTCAM-129}), November~12 and November~17; the FES team counts three such errors since July 2024, so it began before this period.  ``There is a degradation clearly'' (2025-11-18).  In Paris the same fault gave only a following error; at the summit it also gave an overcurrent and an auxiliary-sensor direction error, so the move stopped and timed out after 100\,s.  From November~24 the brakes are warmed up before a move whenever the carousel has been idle for more than five hours, which adds 7\,s.  \rubintkt{LSSTCAM-129} was closed on December~17 and the fault has not recurred.  The warm-up was not counted in the expected exchange time at first, and a filter change nearly timed out on 2026 January~7 until the limit was raised.  A FES-03 event at the start of a move can look like this fault.
 
-\item[FES-03]\label{iss:FES-03} \textbf{Autochanger trucks, homing and the damaged X+ clamp motor.}
-  \emph{First to last mention 2025-02-13 to 2026-07-09; status \textcolor{stmit}{\textbf{Mitigated}}.}
-  The autochanger truck controllers fault with undervoltage errors when the PLC cuts power to a movement it will not allow.  In February a false ``homing not done'' diagnostic triggered a move that should not have been attempted; in December the carousel was not at standby, so the PLC blocked the autochanger and the controllers went to undervoltage (\rubintkt{OBS-1454} records the carousel clamp sensors failing to settle on wake-up).  A new automated homing procedure for the online clamp was qualified in hardware in March but the old method was kept for first photon.  Separately the X+ online clamp motor, damaged in summer 2023, faulted repeatedly during April exchanges and was never repaired.  Alignment test campaigns ran in September; what they concluded is not recorded in these channels.  The cause of the clamp-motor overcurrent was found in 2025 on the spare autochanger: a voltage glitch above 50\,V on the 24\,V line when two brakes engage together, with a discontinuous CANbus ground beside it.  A diode fixes it, and the diode was fitted to the spare; the flight unit was left with the operational rule of not closing both brakes at once, and spare electronics boxes carrying the fix were qualified in early 2026.  The last overcurrent of this kind in these channels is from May 2025; the later overcurrents belong to the carousel controller and are a different fault.  The trucks themselves were improved separately: the synchronized movement had never corrected for the two trucks starting out of step, and a controller offset added on 2026 June~3--12 halved the filter tilt it produced, from about 150 to about 60\,$\mu$m, released as version 44.0.4 on July~9.  Long movements still leave about 200\,$\mu$m uncorrected.
+\item[FES-03]\label{iss:FES-03} \textbf{``Crazy controller'': encoder jumps during rotation.}
+  \emph{First to last mention 2025-12-13 to 2026-05-25; status \textcolor{stopn}{\textbf{Open}}.}
+  At any point of a rotation the carousel encoder can report a sudden jump that does not match the real movement.  The controller then raises a following error, or believes it is on target while it is millimetres away.  According to the FES team, every following-error event since December 2025 is of this type.  The events were $-8045\,\mu$m on 2025 December~13, followed by a controller crash; $+5019\,\mu$m on 2026 March~11, a warning that recovered by itself; $-10187\,\mu$m on March~14 (\rubintkt{OBS-1705}); and on March~15 a following error of 32{,}767, one count short of $2^{15}$, with an emergency stop at full speed (\rubintkt{OBS-1707}).  The carousel speed was cut from 3400 to 500\,rpm until April~8, and on March~18 the fault reaction was changed from a quick stop in 350\,ms, which had caused an overcurrent at full speed, to a slow-down in 1.7\,s.  A recovery procedure for observers exists.  The cause was not found in the period: the microcode, the controller and the encoder were all considered.  The FES team suspected the protection code added in November 2025 (FES-04): in 2026 the cases needing two or three retries were more frequent than chance, and three of the four crashes came just after a brake warm-up; but a Paris test of about 500 exchanges showed no error.  Ordinary earthquakes were noted before the December and March~14 events, but not before March~11; no link is claimed.  The working plan of May~25 still lists it as unfixed (\rubintkt{OBS-1853}).  After the period (FES team, December 2026): a 1\,s delay was added between the relay that allows rotation and the start of the rotation, and the cable between encoder and controller was found badly connected and injecting noise into the trajectory; the issue will be closed if no event occurs by the end of January 2027.
+
+\item[FES-04]\label{iss:FES-04} \textbf{Carousel encoder switch fault (relative to absolute).}
+  \emph{First to last mention 2025-04-23 to 2026-04-14; status \textcolor{stres}{\textbf{Resolved}}.}
+  After each move the carousel controller switches from the relative encoder to the absolute (SSI) encoder to check its position.  The switch sometimes fails with a ``Position Sensor Error'': on 2025 April~23 (\rubintkt{OBS-874}), June~9 and July~23, about once in 400 exchanges, and three times since July 2024.  The switch often needs more than one try, and at a very low rate --- about once in 1000 exchanges --- it ends in a controller crash.  From 2025 November~24 the controller is reset automatically as a recovery, without stopping the exchange, and the FES team considers the issue fixed.  The summit recovery rate per rotation was 5.92\,\% in July--September 2025 and 3.95\,\% in 2026.  It is a separate issue from FES-03.
+
+\item[FES-05]\label{iss:FES-05} \textbf{Carousel clamp friction.}
+  \emph{First to last mention 2025-04-28 to 2026-06-15; status \textcolor{stres}{\textbf{Resolved}}.}
+  The dominant filter-exchange failure of 2025: a carousel clamp did not open or lock in the allowed time, and the exchange faulted.  The X$-$ clamps of sockets~1 and 4 were the worst.  From late April their opening time doubled, and from about May~10 it kept degrading; on May~29 the socket~4 clamp did not open at all.  On May~22 the Paris prototype was regreased and its unlock time fell from over 5\,s to 700\,ms: the X$-$ clamps had received only a trace of grease in 2020, and the very dry camera air made it worse.  The worst period was the end of June and early July, with six unclamp errors in one week.  The July fixes were an automated unlock recovery and a small current increase for sockets~1 and 4 (July~9), a fix for the autochanger staying powered and pushing during unclamping, and a shorter timeout with a new current ramp (July~11); a higher speed cap tried on July~8 did not help.  In the October 2025 maintenance all ten clamps were cleaned and greased.  The socket~4 X$-$ clamp had almost no grease and black residue; the socket~1 and 4 X$-$ clamps were replaced by spares, the socket~1 unlock cable having been badly mounted from the start and the old clamps showing friction in a moving part, probably from manufacturing.  The socket~3 X+ clamp showed steel on steel on an uncoated surface, without damage.  Afterwards unlock took 1.5--1.9\,s instead of up to 5\,s, and socket~3 ``never worked so well'' (2025-10-21).  Socket~1 kept a mild X$-$ friction that is easily recovered, which is why the issue is counted as fixed; a short current pulse after release was tested against it on 2026 June~15.  The X+ unlock cable is a separate issue (FES-06).
+
+\item[FES-06]\label{iss:FES-06} \textbf{Friction in the carousel X+ unlock cable.}
+  \emph{First to last mention 2025-12-08 to 2025-12-09; status \textcolor{stopn}{\textbf{Open}}.}
+  The X+ unlock cable of a carousel clamp can stick, so that the clamp does not reach a clean state.  On 2025 December~8, after about 30 exchanges between sockets~1 and 5 only, the socket~3 X+ lock sensor fell below its limit (8828 against 8912) and the carousel sensors did not settle at wake-up (\rubintkt{OBS-1454}); a rotation reset it.  The FES team called it worrying.  The workaround is to free the cable by rotating the carousel, or by opening and closing the clamp.  Unlike FES-05 this is a pure cable issue, and it is not fixed.  After the period (FES team, November--December 2026): a similar event was reported on socket~1, an automated software recovery is under development, and a later hardware inspection may allow a full fix.
+
+\item[FES-07]\label{iss:FES-07} \textbf{Carousel socket 3 slip-ring collector.}
+  \emph{First to last mention 2025-04-13 to 2026-01-16; status \textcolor{stres}{\textbf{Resolved}}.}
+  From 2025 April~13 socket~3 lost communication during rotation and was set unavailable.  On April~24 one of the three spring-loaded carbon contacts of its CAN collector was found stuck; the collector was replaced, together with the power collector (\rubintkt{SUMMIT-10680}).  The cause was not fully identified: very dry air making the carbon brushes rough, a narrow 50\,$\mu$m gap and dust were all named.  A re-analysis of the data in early 2026 counted about 1800--2400 communication errors per socket in April 2025, 0--17 in May, and 0--4 from June 2025 to January 2026; earlier estimates made at the time were not accurate.  A new PEEK envelope was not available in April, so socket~3 first received the old design.  In October 2025 the new design was fitted to the eight spare collectors and to the collectors of sockets~1, 2 and 3; sockets~4 and 5 were left as they were.  The data gave ``no pressure to replace collectors'' (2026-01-16).
+
+\item[FES-08]\label{iss:FES-08} \textbf{Heavy filters not fully engaged in the carousel clamps.}
+  \emph{First to last mention 2025-04-07 to 2025-10-09; status \textcolor{stres}{\textbf{Resolved}}.}
+  At zenith the 33\,kg g filter in socket~4 was 100\,$\mu$m short of full engagement in the X$-$ clamp.  Its pins were from batch~III, while the clamps had been tuned with batch~V pins; the u filter had shown the same problem and received batch~V pins in August 2024.  Per-socket push offsets were used meanwhile.  Worn and scratched g pins were seen on July~30, and the pins were replaced on August~11 (\rubintkt{SUMMIT-11092}).  The offset was removed on October~9.
+
+\item[FES-09]\label{iss:FES-09} \textbf{Carousel and autochanger deadlock.}
+  \emph{First to last mention 2025-07-24 to 2025-10-15; status \textcolor{stres}{\textbf{Resolved}}.}
+  On 2025 July~24 all filter-exchange motion froze at socket~3 (\rubintkt{OBS-1130}, \rubintkt{OBS-1131}).  The carousel clamp did not open because of friction (FES-05).  The carousel PLC then refused to unclamp and the autochanger PLC refused to move the trucks: the first combines its conditions with OR and the second with AND, so neither gave way.  The jam released itself when the mount reached the horizon, gravity helping to free the clamp.  On July~29 loading a filter needed the hand-off raised by 150\,$\mu$m and an engineering-mode override, and on August~7 a latch again failed to close, so +150\,$\mu$m became the default.  Swaps became weekly while socket~3 was out of service, and stopped from August~14 until the October maintenance.  A truck misalignment of 175\,$\mu$m was noted at the time, but the FES team concluded it was not related.  The clamp maintenance of October 2025 removed the friction, and with it the origin of the deadlock.
+
+\item[FES-10]\label{iss:FES-10} \textbf{Autochanger trucks: undervoltage, homing and alignment.}
+  \emph{First to last mention 2025-01-28 to 2026-07-09; status \textcolor{stmit}{\textbf{Mitigated}}.}
+  The TTC580 module must be reset to avoid undervoltage faults: daily from 2025 January~28, monthly from July, then at each filter swap.  A false ``homing not done'' diagnostic appeared at start-up from mid-January 2025, and a new homing method for the online clamps was qualified on March~27--28; a further Y$-$ homing, opening half way in profile mode before finishing in current mode, was qualified on the camera on 2026 June~10 and is needed before the spare autochanger can be used.  The truck position gains differed from the prototype for no known reason, and the AC1 integral gain was changed from 995 to 3939 on 2025 September~7.  Trucks aligned to within 20\,$\mu$m drifted back to about 140\,$\mu$m when motion restarted (October~30), and each truck oscillated by about $\pm$150\,$\mu$m (November~28).  In June 2026 the team found that the synchronized move had never corrected the starting offset between the trucks.  A follower offset was added: on AC1 the offset at arrival fell from $-148$ to $-11\,\mu$m, and the filter tilt from up to 150 to about 60\,$\mu$m.  It was released as version 44.0.4 on July~9.  Short moves against gravity still keep about 70\,$\mu$m of offset.
 
 \begin{figure}[H]
 \centering
-\includegraphics[height=4.98cm]{issues2025/figs/FES-03-a.jpg}\hfill
-\includegraphics[height=4.98cm]{issues2025/figs/FES-03-b.jpg}
-\caption{\textbf{FES-03.} Left: an autochanger on its stand in the clean room, where the homing procedure was qualified (2025-04-07).  Right: the quadbox power panel, whose FES carousel, clamp, loader and brake channels are the supplies behind the truck undervoltage faults (2025-02-13).}
-\label{fig:iss-FES-03}
+\includegraphics[height=4.98cm]{issues2025/figs/FES-10-a.jpg}\hfill
+\includegraphics[height=4.98cm]{issues2025/figs/FES-10-b.jpg}
+\caption{\textbf{FES-10.} Left: an autochanger on its stand in the clean room, where the homing procedure was qualified (2025-04-07).  Right: the quadbox power panel, whose FES carousel, clamp, loader and brake channels are the supplies behind the truck undervoltage faults (2025-02-13).}
+\label{fig:iss-FES-10}
 \end{figure}
 
-\item[FES-04]\label{iss:FES-04} \textbf{Carousel controller position glitches and emergency stops.}
-  \emph{First to last mention 2025-09-14 to 2026-04-14; status \textcolor{stopn}{\textbf{Open}}.}
-  A rotation ends with the controller believing it has reached standby while it is somewhere else.  It starts on 2025 September~14 with a carousel that would not move on the first try (\rubintkt{LSSTCAM-129}), and the errors grow: $-8045\,\mu$m on December~13 --- together with a controller crash that was never explained --- then $+5019$ on 2026 March~11, $-$10187 on March~14 (\rubintkt{OBS-1705}), and on March~15 a following error of 32{,}767\,$\mu$m, one count short of $2^{15}$, with the carousel bouncing off a limit at full speed (\rubintkt{OBS-1707}).  The carousel was run at 500\,rpm instead of 3400 until April~8.  The reading is a corrupted following-error value from the controller microcode, suspected to come from a protection added in November 2025.  What was changed on March~18 was the consequence and not the cause: the fault reaction was set to slow down rather than stop violently.  Rates measured afterwards did fall --- 5.92 to 3.95\,\% of rotations needing a recovery --- but Paris and the summit do not agree, and the working plan of May~25 still lists it as unfixed (\rubintkt{OBS-1853}).  A brake warm-up added in November 2025 as a mitigation had its own small consequence: it was not counted in the expected exchange time, and a filter change nearly timed out on 2026 January~7 until the limit was raised.
+\item[FES-11]\label{iss:FES-11} \textbf{AC1 X+ online clamp overcurrent.}
+  \emph{First to last mention 2025-03-19 to 2026-03-20; status \textcolor{stmit}{\textbf{Mitigated}}.}
+  The X+ online clamp of the autochanger on the camera had faulted since November 2024.  On 2025 April~17, 21 and 22 it raised an overcurrent with a breach error and lost its homing each time.  From April~22 the brake is no longer applied when the clamp opens.  Errors still came on April~30 and May~23 (\rubintkt{OBS-968}) --- it ``goes bad each $\sim$100 exchanges'' (2025-05-23) --- and May~23 is the last of this type in the channels.  Bench tests on the spare autochanger in October 2025 found the mechanism: when the X$-$ brake engages, a spike above 50\,V reaches the X+ controller input, and a CANbus ground was discontinuous.  Diodes bring the spike below 30\,V; both were fixed on the spare, and spare electronics boxes with the fix were validated on 2026 March~20.  AC1 keeps its old electronics until the autochanger swap.  Earlier hypotheses of a software fault or a damaged motor from 2023 are probably not correct.  After the period (FES team, December 2026): the swap of AC1 with AC2 is planned for the end of August 2027.
 
-\item[FES-05]\label{iss:FES-05} \textbf{Loader 2 linear-table oil leak.}
-  \emph{First to last mention 2026-06-19 to 2026-07-20; status \textcolor{stopn}{\textbf{Open}}.}
-  Oil was found seeping from the vertical linear table of loader~2 on 2026 June~19, in the middle of a filter swap, which was canceled.  The loader was cleaned on July~6 and oil was found again at the same bolt on July~20; after that re-inspection the reading offered was that a significant part of the grease has melted into oil, against the designers' position that the table holds no oil and that its grease should not liquefy under summit conditions.  A single-loader procedure using the filter storage box was written for the July swap.  The drain tap could not be opened --- the screw is locked, on the summit unit and on the prototype in Paris alike --- so the table could not even be emptied.  The repair under discussion, a new linear table, is a matter of months.
+\item[FES-12]\label{iss:FES-12} \textbf{Autochanger relay chatter from inclinometer glitches.}
+  \emph{First to last mention 2025-04-18 to 2025-10-15; status \textcolor{stres}{\textbf{Resolved}}.}
+  Near the rotator limit the autochanger inclinometer input to the PLC oscillates, and each glitch toggled the clamp relays.  The relays are rated for about 100{,}000 operations, and a relay failure would have meant sending the autochanger box to France.  New PLC code was installed on AC2 on April~29 and on AC1 on June~10--11: ``The relays of the clamps should now stay quiet when the rotator reaches the inclinometer limit.''  During the AC1 work a front-box screw fell into the camera and was retrieved.  Sleep mode was added to the safety equations on October~15.
 
-\item[FES-06]\label{iss:FES-06} \textbf{Carousel and autochanger deadlock on misaligned trucks.}
-  \emph{First to last mention 2025-07-24 to 2025-07-30; status \textcolor{stres}{\textbf{Resolved}}.}
-  On 2025 July~24 all filter-exchange motion froze at socket~3.  The autochanger trucks entered the clamp badly out of step --- 175 to 250\,$\mu$m apart --- and the two controllers then vetoed each other: with the autochanger no longer reading itself at standby and a filter mid-exchange, the carousel PLC refused to unclamp and the autochanger PLC refused to move the trucks, so neither would give way.  Recovery was mechanical: the camera was moved to horizontal and gravity released the jam.  A second jam followed on July~29 and needed an engineering-mode override; socket~3 was taken out of service until the October maintenance and a filter was removed for inspection, its pins found worn and replaced (\rubintkt{OBS-1130}, \rubintkt{OBS-1131}, \rubintkt{SUMMIT-11092}).  The X+ clamp was found closing in front of the filter pin, probably from friction or damage, and that clamp was worked on in October (FES-01).  Nobody connected the truck misalignment corrected in June 2026 (FES-03) back to this jam.
+\item[FES-13]\label{iss:FES-13} \textbf{Autochanger temperature sensors and CANbus glitches.}
+  \emph{First to last mention 2025-07-24 to 2026-06-12; status \textcolor{stopn}{\textbf{Open}}.}
+  From 2025 July~24 the AC1 rear-box temperatures dropped out, after bursts since April.  The SENECA temperature modules go bus-off after long power-on; they are on the safety power and cannot be power-cycled, so an NMT reset is used.  On the spare autochanger, module~2 kept disconnecting (October, December); swapping the module in March 2026 did not fix it.  In March 2026 the AC1 dropouts were found to depend on telescope position, and a poor contact in the interface cable was suspected.  On June~12 a new CANbus monitoring tool showed the proximity-probe controller of the spare flooding the bus; a reset fixed it, and it may explain the module~2 disconnects.  The recurrent disconnection is a worry because the module cannot be power-cycled on the camera, and its origin is still under investigation.
 
-\item[FES-07]\label{iss:FES-07} \textbf{Autochanger relay wear from inclinometer glitches near zenith.}
-  \emph{First to last mention 2025-04-28 to 2025-06-11; status \textcolor{stres}{\textbf{Resolved}}.}
-  The autochanger's inclinometer glitches as it passes through the gravity null, and each glitch toggled the clamp relays; the relays are rated for of order 100{,}000 operations, so this was a wear-out risk rather than a fault.  It was raised in April 2025 and fixed by a PLC firmware update on June~9--11: ``The relays of the clamps should now stay quiet when the rotator reaches the inclinometer limit.''
+\item[FES-14]\label{iss:FES-14} \textbf{Stray light and shadows from the autochanger.}
+  \emph{First to last mention 2025-09-30 to 2026-06-12; status \textcolor{stopn}{\textbf{Open}}.}
+  Before the period, light from the LEDs inside the online-clamp motor encoders reached the focal plane; it was found in 2024 and masked, and is fixed.  On 2025 September~30 an autochanger latch cable was seen clearly in the images, and a better restraint and a black cable were requested.  The X+ latch cables, re-assembled in November 2024 with poor access, were found to match the shape of the vignetting, but touching them was judged too risky because control of the latch could be lost (October~15); a real fix needs AC1 out of the camera.  On the spare the cable path is clean (2026-05-27).  A laser test on the spare in November 2025 showed light bouncing in the truck lead-screw cavity and reflecting off the screw, and some unmasked metal near the Y$-$ online-clamp motor, which received the last planned mask on 2026 June~12.  After the period (FES team, December 2026): the latch cable will be fixed by the August 2027 autochanger swap, no workable solution has been found for the lead-screw reflections, and a black paint is being evaluated for the remaining bright screws, where tape cannot be used.
 
-\item[FES-08]\label{iss:FES-08} \textbf{Wake-up race leaving a filter reported unavailable.}
-  \emph{First to last mention 2025-05-15 to 2025-07-11; status \textcolor{stres}{\textbf{Resolved}}.}
-  Waking the carousel from power save could leave a socket's state unsettled, so that a filter present in the camera was reported as not available (\slactkt{LSSTCCSFCS-652}, \rubintkt{OBS-1004}).  Power-save corrections went in with version 8.1.2 of the filter-changer software in April 2025 and the fault appeared again in June, so that pass did not cover it.  A further patch for the bad wake-up was deployed on the summit on July~9, and on July~11 the carousel was additionally made to wake itself before any shutdown or restart, so that the states read afterwards are meaningful.
+\item[FES-15]\label{iss:FES-15} \textbf{Loader commissioning faults.}
+  \emph{First to last mention 2025-04-15 to 2025-11-11; status \textcolor{stres}{\textbf{Resolved}}.}
+  On 2025 April~15 the filter-distance limit in the loader safety PLC stopped the PLC; it was raised from 65 to 85 on both loaders the next day.  From mid-May loader~1 raised a positive-limit-switch error at hand-off, because the table retracts a few micrometres in the cold; the switch was moved 600\,$\mu$m lower on June~27.  The hook~1 close sensor of loader~1 was corrected.  On November~11 the hook force read 25\,V, below the 27\,V minimum.
 
-\item[FES-09]\label{iss:FES-09} \textbf{Loader carrier overshoot at the handoff position.}
+\item[FES-16]\label{iss:FES-16} \textbf{Loader carrier overshoot at the hand-off position.}
   \emph{First to last mention 2026-05-12 to 2026-05-25; status \textcolor{stopn}{\textbf{Open}}.}
-  During the filter swap of 2026 May~12 the empty loader carrier reported itself on target at the handoff position and then overshot it by about 50\,$\mu$m, so the next command was rejected.  It was recovered by hand from the interface.  A ticket was opened for a proper plan (\rubintkt{LSSTCAM-177}) and the working plan of May~25 still lists it as a rare error to be fixed.  One occurrence.
+  During the swap of 2026 May~12 the empty loader carrier stopped within 1\,$\mu$m of the hand-off position, then moved by 55\,$\mu$m.  It was no longer at hand-off, so the hook command was rejected; it was recovered from the interface.  The loader designers' reading is that the motor current was cut before the brake engaged, so the carrier slid; why the current was cut is not known, and the brake state cannot be read in the trending.  It had never happened before.  A ticket was opened (\rubintkt{LSSTCAM-177}), an automatic recovery was proposed, and the working plan of May~25 lists it as a rare error to fix.
 
-\item[FES-10]\label{iss:FES-10} \textbf{Carousel wake-up with the standby probe and the socket sensor disagreeing.}
-  \emph{First to last mention 2026-04-27 to 2026-05-07; status \textcolor{stopn}{\textbf{Open}}.}
-  A carousel raised a not-at-standby alarm on 2026 April~27 although the sensor that reports whether a socket is empty disagreed with the standby probe after the wake-up.  A mechanism was proposed in early May and was not settled; the request at the end of the discussion was for a meeting rather than a fix.  It is a different failure from FES-04, which is a position error rather than a disagreement between two sensors.
+\item[FES-17]\label{iss:FES-17} \textbf{Loader 2 linear-table oil leak.}
+  \emph{First to last mention 2026-06-19 to 2026-07-20; status \textcolor{stopn}{\textbf{Open}}.}
+  On 2026 June~19 oil was found inside the empty loader~2, in the middle of a filter swap, which was canceled.  No swaps were allowed until the source was understood, and two were skipped.  When the loader was opened on July~6 the oil was the original oil, as the loader had not been cleaned; none was found at the top, and the table moved normally.  The views on the source differed: oil separated from the grease of the roller screw, grease from the motor bearings, or the table itself --- which the vendor says holds only grease rated from $-35$ to $+140\,^{\circ}$C.  The drain tap cannot be opened: a glued locking screw blocks it and cannot be reached with the table mounted, on the spare and on the Paris prototype alike.  The loader servicing frame shipped to Chile in 2024 could not be found.  A single-loader procedure with the storage box was used from July~7 (\rubintkt{SUMMIT-12276}); the opening is tracked in \rubintkt{SUMMIT-12993}.  The loader was cleaned on July~6 and oil was found again at the same bolt on July~20, the grease appearing partly turned to oil.  After the period (FES team, December 2026): liquefied rail grease is the current view, to be confirmed when the rails are dismounted, and new rails with a vacuum-compatible lubricant have been ordered.
+
+\item[FES-18]\label{iss:FES-18} \textbf{Wake-up race leaving a filter reported unavailable.}
+  \emph{First to last mention 2025-04-21 to 2025-07-11; status \textcolor{stres}{\textbf{Resolved}}.}
+  After waking from power save, a socket could show the wrong state, and a filter in the camera was then reported unavailable (\slactkt{LSSTCCSFCS-652}, \rubintkt{OBS-1004}).  Wake-up failures began on 2025 April~21 and the timeout was raised from 5 to 15\,s.  Sockets were then found to stay too long in their booting state, a trending query on an empty socket during wake-up caused further failures (May~31, June~15), and on July~7 an empty socket read as not lockable.  On the night of July~11 no usable filter was reported and observing continued with the one filter in the autochanger.  The fix took several software iterations (versions 8.1.2 and 8.2), a patch on July~9, and from July~11 a wake-up of the carousel before any shutdown or restart.
+
+\item[FES-19]\label{iss:FES-19} \textbf{Standby probe not fully awake at wake-up.}
+  \emph{First to last mention 2026-04-27 to 2026-05-25; status \textcolor{stopn}{\textbf{Open}}.}
+  On 2026 April~27 the standby probe read 0 at wake-up and 1 about 0.8\,s later, and the filter changer raised a not-at-standby alarm while the empty-socket sensor read correctly throughout.  It was the first occurrence, well under one in 1000.  The probe gives wrong information because it is not yet fully awake.  It is unrelated to FES-02 and FES-03.  The working plan of May~25 lists it.  After the period (FES team, December 2026): software that emulates the expected probe state, to detect that it is not yet awake, is under development.
+
+\item[FES-20]\label{iss:FES-20} \textbf{Controller parameter drift.}
+  \emph{First to last mention 2025-03-19 to 2026-06-09; status \textcolor{stopn}{\textbf{Open}}.}
+  The same controller parameter did not always have the same value on the prototype, on the two autochangers and in the configuration files.  On 2025 March~19 an old loader configuration file was found overriding an AC1 encoder parameter with a value about 46 times too large; without the fix the movement could have gone out of control.  The carousel configuration was also being overridden by a later file.  Clamp controller settings were saved to permanent memory only on July~18, the configuration check did not cover the feed-forward parameters (September~7), new general parameters broke the start-up of the spare autochanger (November~4), and the acceleration feed-forward of the carousel controller was found to be 9000 in Paris and 0 at the summit (November~18).  On 2026 June~9 the parameters of all controllers on the camera were dumped as a new reference; the previous one was from February 2024 at SLAC.
+
+\item[FES-21]\label{iss:FES-21} \textbf{Camera access-cover screws wearing out.}
+  \emph{First to last mention 2025-05-06 to 2026-06-09; status \textcolor{stopn}{\textbf{Open}}.}
+  Each filter swap opens covers on the camera body.  On 2025 May~6 metal dust from the cover screws was found, and a HEPA vacuum was added to the procedure.  By 2026 May~26 one bay-panel screw was no longer usable and the top-panel screws were harder to turn at each swap; the summit mechanics preferred to have a fix ready well before another year.  Leaving off the outer panel at the loader opening, after a stray-light check, and a single cover or modified covers were the options discussed.  After the period (FES team, December 2026): not yet done, with a new target of August 2027.
 
 \end{description}
 
