@@ -40,7 +40,7 @@
 % \setDocCurator{The Curator of this Document}
 
 \setDocAbstract{%
-This technote describes what we found during the LSST Camera commissioning.
+This technote describes the commissioning of the LSST Camera on the telescope, from 2025 to the storm of July 2026. We first summarize the issues found in this period. Claude built this summary from Slack messages with a number of iterations. It tracks 64 issues: 28 were resolved or mitigated, 9 were worked around, and 25 were still open at the end of the period. We then describe the major topics in detail. These include the recovery of non-functional sensors, the temperature sensitivity of the cryo system, DAQ and REB firmware development, FES commissioning, and shutter reliability. Next, we describe camera optimizations: sequencer changes and the new idle clear. We also describe eo\_pipe, the tool we used to verify these changes. Finally, we present on-sky results on high-flux sensitivity, pinhole repeatability, phosphorescence, and persistence. On-sky data confirm that persistence stays at the sub-ADU level after the Run 7 voltage change.
 }
 
 % Change history defined here.
@@ -87,16 +87,15 @@ This technote describes what we found during the LSST Camera commissioning.
 
 \input{refrig/episodes}
 
-
-\subsection{CCS development}
-- CCS
+%\subsection{CCS development}
+%- CCS
 
 \subsection{DAQ and REB's Firmware development}
 \input{rebfirmware/daq_changelog}
 \input{rebfirmware/rebfirmware}
 
-\subsection{Observation control}
-- OCS integration kfanning
+%\subsection{Observation control}
+%- OCS integration kfanning
 
 \subsection{Filter Exchange System Commissioning}
 
@@ -106,21 +105,20 @@ This technote describes what we found during the LSST Camera commissioning.
 
 \input{shutter/shutter}
 
-\subsubsection{Shutter blade trajectory fitting}
-@andy rasmussen  shutter blade trajectory fitting
+%\subsubsection{Shutter blade trajectory fitting}
+%@andy rasmussen  shutter blade trajectory fitting
+%
+%\subsection{Guider star finder}
+%@Aaron Roodman star finder in guider
 
-\subsection{Guider star finder}
-@Aaron Roodman star finder in guider
-
-\subsection{Historical telemetry of infrastructure cut events: electricity, glycol, dynalene and air}
-@Homer Neal telemetries of infrastructure cut events, electricity, glycol, dynalene, and air
+%\subsection{Historical telemetry of infrastructure cut events: electricity, glycol, dynalene and air}
+%@Homer Neal telemetries of infrastructure cut events, electricity, glycol, dynalene, and air
+%
 
 \section{Camera optimization}\label{sec:optimizations}
 
 \subsection{Sequencer changes}
 \input{sequencer/sequencer}
-
-- R30/S12 and R23/Reb10 -- I will try to collect all the information from Slack
 
 \subsection{Re-implementation of "clear" operation during the idle time}
 \input{idleclear/idleclear}
@@ -131,9 +129,9 @@ This technote describes what we found during the LSST Camera commissioning.
 \input{eo_results/eo_pipe}
 
 % result from EO testing
-- Correlated noise -- Pierre Astier or Pierre Antilogus
-
-- PTC -- Pierre Astier
+%- Correlated noise -- Pierre Astier or Pierre Antilogus
+%
+%- PTC -- Pierre Astier
 \newpage
 \section{Camera on-sky performance}\label{sec:performance}
 
